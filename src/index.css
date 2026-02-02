@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body{
+    background-color: #87583e;
+    font-family:Arial, Helvetica, sans-serif;
+}
